@@ -1,20 +1,7 @@
 <div align="center">
 
-<br />
-
-<code>† OCH ABYSS STUDIO</code> &nbsp;·&nbsp; <code>CARVED BY HUMANS · POLISHED BY CODE</code>
-
-<h1>
-  Karan OCH — <em>ohiocodehunter</em>
-</h1>
-
-<p>
-  <strong>Quietly lethal digital systems.</strong><br />
-  <sub>Full-Stack MERN Architect &nbsp;·&nbsp; Dark Minimal Interfaces &nbsp;·&nbsp; Remote Worldwide (EN / 日本語)</sub>
-</p>
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=900&color=DC143C&center=true&vCenter=true&width=520&lines=Minimal+form%2C+maximum+velocity.;React+%2B+TanStack+Start+%2B+TypeScript.;Node.js+%2B+MongoDB+%2B+GSAP+Motion.;Bilingual+EN+%2F+JA+Web+Experiences." alt="OCH Typing Banner" />
+<a href="https://ohiocodehunter.com">
+  <img src="https://github.com/ohiocodehunter/ghothic-portfolio/blob/main/.github/assets/readme-hero-banner.svg?raw=true" width="100%" alt="OCH Abyss Studio — Karan OCH" />
 </a>
 
 <br /><br />
@@ -22,6 +9,7 @@
 <a href="https://ohiocodehunter.com"><img src="https://img.shields.io/badge/Portfolio-ohiocodehunter.com-050406?style=for-the-badge&logo=vercel&logoColor=dc143c&labelColor=0d070a&color=dc143c" alt="Portfolio" /></a>
 <a href="https://ohiocodehunter.com/blog"><img src="https://img.shields.io/badge/Journal-Blog-050406?style=for-the-badge&logo=ghost&logoColor=f4efe6&labelColor=0d070a&color=1f1216" alt="Journal" /></a>
 <a href="https://ohiocodehunter.com/music"><img src="https://img.shields.io/badge/Audio-Lofi_Lounge-050406?style=for-the-badge&logo=youtubemusic&logoColor=dc143c&labelColor=0d070a&color=1f1216" alt="Lofi Lounge" /></a>
+<a href="mailto:ohiocodehunter.dev@gmail.com"><img src="https://img.shields.io/badge/Contact-Start_Project-050406?style=for-the-badge&logo=gmail&logoColor=ff2a3c&labelColor=0d070a&color=1f1216" alt="Contact" /></a>
 
 </div>
 
@@ -48,25 +36,31 @@ I build fast web apps, clean APIs, and dark editorial interfaces with **React**,
 
 <table>
   <tr>
-    <td width="52%" valign="top">
+    <td width="50%" valign="top">
       <h4>† OCH Abyss Studio — Portfolio</h4>
-      <p>Dark gothic minimalist developer portfolio built with <strong>TanStack Start</strong>, <strong>React</strong>, <strong>TypeScript</strong>, <strong>GSAP</strong>, and <strong>MongoDB Atlas</strong>. Includes optical hero distortion, bilingual <code>EN / 日本語</code> mode, a markdown Journal, and a custom Lofi Lounge player.</p>
+      <p>Dark gothic minimalist portfolio built with <strong>TanStack Start</strong>, <strong>React</strong>, <strong>TypeScript</strong>, <strong>GSAP</strong>, and <strong>MongoDB Atlas</strong>. Features optical distortion, bilingual <code>EN / 日本語</code> mode, a Journal, and a Lofi Lounge player.</p>
       <p>
         <code>React</code> <code>TanStack Start</code> <code>TypeScript</code> <code>MongoDB</code> <code>GSAP</code>
       </p>
-      <a href="https://ohiocodehunter.com">Live Site ↗</a> &nbsp;·&nbsp;
+      <a href="https://ohiocodehunter.com">Live Preview ↗</a> &nbsp;·&nbsp;
       <a href="https://github.com/ohiocodehunter/ghothic-portfolio">Source ↗</a>
+      <br /><br />
+      <a href="https://ohiocodehunter.com">
+        <img src="https://github.com/ohiocodehunter/ghothic-portfolio/blob/main/.github/assets/portfolio-preview.svg?raw=true" width="100%" alt="OCH Abyss Studio Portfolio Preview" />
+      </a>
     </td>
-    <td width="48%" valign="top">
+    <td width="50%" valign="top">
       <h4>PulseFitX — AI Fitness Platform</h4>
-      <p>Full-stack AI fitness and nutrition platform featuring AI meal planning, workout tracking, recovery scoring, multilingual <code>EN / JA</code> support, and an AI fitness coach.</p>
+      <p>Full-stack AI fitness and nutrition platform featuring AI meal planning, workout tracking, recovery scoring, multilingual <code>EN / JA</code> support, and a personalized AI fitness coach.</p>
       <p>
         <code>React</code> <code>Vite</code> <code>Firebase</code> <code>Firestore</code> <code>Gemini AI</code>
       </p>
       <a href="https://pulsefitx.netlify.app">Live Demo ↗</a> &nbsp;·&nbsp;
       <a href="https://github.com/ohiocodehunter/PulseFitX/releases">Android APK ↗</a>
       <br /><br />
-      <img src="https://github.com/ohiocodehunter/pulsefitx/blob/main/src/assets/preview.png?raw=true" width="100%" alt="PulseFitX Preview" />
+      <a href="https://pulsefitx.netlify.app">
+        <img src="https://github.com/ohiocodehunter/pulsefitx/blob/main/src/assets/preview.png?raw=true" width="100%" alt="PulseFitX Preview" />
+      </a>
     </td>
   </tr>
 </table>
@@ -101,7 +95,7 @@ I build fast web apps, clean APIs, and dark editorial interfaces with **React**,
 ![Vite](https://img.shields.io/badge/Vite-050406?style=for-the-badge&logo=vite&logoColor=dc143c)
 ![JavaScript](https://img.shields.io/badge/JavaScript-050406?style=for-the-badge&logo=javascript&logoColor=dc143c)
 
-**Backend & Data**
+**Backend & Craft**
 
 ![Node.js](https://img.shields.io/badge/Node.js-050406?style=for-the-badge&logo=node.js&logoColor=dc143c)
 ![Express](https://img.shields.io/badge/Express-050406?style=for-the-badge&logo=express&logoColor=dc143c)
@@ -146,5 +140,9 @@ I build fast web apps, clean APIs, and dark editorial interfaces with **React**,
 
 <sub><code>FORGED IN SHADOW // POLISHED BY CODE</code></sub><br />
 <sub>Available for select projects and remote full-stack work.</sub>
+
+<br /><br />
+
+<img src="https://github.com/ohiocodehunter/ghothic-portfolio/blob/main/.github/assets/readme-abyss-horizon.svg?raw=true" width="100%" alt="" />
 
 </div>

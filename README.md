@@ -112,8 +112,6 @@ I build fast web apps, clean APIs, and dark editorial interfaces with **React**,
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=ohiocodehunter&show_icons=true&bg_color=050406&title_color=dc143c&icon_color=dc143c&text_color=f4efe6&border_color=3a0d16&hide_border=false" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ohiocodehunter&layout=compact&bg_color=050406&title_color=dc143c&text_color=f4efe6&border_color=3a0d16&hide_border=false" alt="Top Languages" />
 
 <br />
 

@@ -1,122 +1,150 @@
-<h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="Waving Hand"> Hi there, I'm Karan 
-  <br>(aka <a href="https://karan-och.netlify.app" target="_blank">ohiocodehunter</a>)
+<div align="center">
+
+<br />
+
+<code>† OCH ABYSS STUDIO</code> &nbsp;·&nbsp; <code>CARVED BY HUMANS · POLISHED BY CODE</code>
+
+<h1>
+  Karan OCH — <em>ohiocodehunter</em>
 </h1>
 
-<h3 align="center" style="margin: 20px 0;">
-  👨‍💻 Software Engineer | Frontend Alchemist | Full Stack Wizard 🪄
-</h3>
+<p>
+  <strong>Quietly lethal digital systems.</strong><br />
+  <sub>Full-Stack MERN Architect &nbsp;·&nbsp; Dark Minimal Interfaces &nbsp;·&nbsp; Remote Worldwide (EN / 日本語)</sub>
+</p>
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=900&color=DC143C&center=true&vCenter=true&width=520&lines=Minimal+form%2C+maximum+velocity.;React+%2B+TanStack+Start+%2B+TypeScript.;Node.js+%2B+MongoDB+%2B+GSAP+Motion.;Bilingual+EN+%2F+JA+Web+Experiences." alt="OCH Typing Banner" />
+</a>
+
+<br /><br />
+
+<a href="https://ohiocodehunter.com"><img src="https://img.shields.io/badge/Portfolio-ohiocodehunter.com-050406?style=for-the-badge&logo=vercel&logoColor=dc143c&labelColor=0d070a&color=dc143c" alt="Portfolio" /></a>
+<a href="https://ohiocodehunter.com/blog"><img src="https://img.shields.io/badge/Journal-Blog-050406?style=for-the-badge&logo=ghost&logoColor=f4efe6&labelColor=0d070a&color=1f1216" alt="Journal" /></a>
+<a href="https://ohiocodehunter.com/music"><img src="https://img.shields.io/badge/Audio-Lofi_Lounge-050406?style=for-the-badge&logo=youtubemusic&logoColor=dc143c&labelColor=0d070a&color=1f1216" alt="Lofi Lounge" /></a>
+
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://media.tenor.com/hVRhFeDFW6oAAAAi/anime-wave.gif" alt="Debugging GIF" style="max-width: 100%; height: auto; max-height: 300px;">
-</p>
+### `01 //` Studio & Identity
 
-<p align="center" style="margin: 20px; font-size: 1.1rem; line-height: 1.5;"> 
-Hey there! I'm Karan, a passionate software engineer dedicated to crafting seamless, engaging, and scalable digital experiences. With expertise in <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>Bootstrap</strong>, <strong>React</strong>, <strong>JavaScript</strong>, <strong>MongoDB</strong>, and <strong>Node.js</strong>, I combine creativity with technical proficiency to deliver exceptional solutions.
+```ts
+const ohiocodehunter = {
+  alias: "Karan OCH",
+  studio: "OCH abyss studio",
+  role: "Founder & Full-Stack Developer",
+  focus: ["Dark Minimal UI", "Full-Stack MERN", "GSAP & WebGL Motion", "Bilingual Web (EN / JP)"],
+  sideQuests: ["Network Security & CTFs", "Lofi Lounge Curation", "Street Photography"],
+  mode: "Minimal form, maximum velocity.",
+};
+```
 
-From building responsive UIs to architecting robust backends, I enjoy turning complex challenges into elegant results. Whether it's a dynamic web app or a scalable database structure, I love innovating and pushing boundaries.
-</p>
+I build fast web apps, clean APIs, and dark editorial interfaces with **React**, **TypeScript**, **TanStack Start**, **Node.js**, and **MongoDB**. Under **ohiocodehunter**, I work remotely on bilingual English/Japanese websites, motion-driven frontends, and resilient full-stack systems.
 
 ---
-## 🚀 Portfolio Showcase
+
+### `02 //` Flagship Works
 
 <table>
-<tr>
-<td width="100%">
-
-### 💚 PulseFitX
-
-**AI-Powered Fitness & Nutrition Platform**
-
-A modern full-stack fitness platform featuring AI meal planning, workout tracking, nutrition analytics, recovery scoring, multilingual support (English & Japanese), and a personalized AI fitness coach.
-
-**Tech:** React • Vite • Firebase • Firestore • Gemini AI • Tailwind CSS
-
-🔗 **Live Demo:** https://pulsefitx.netlify.app
-📱 **Android APK:** https://github.com/ohiocodehunter/PulseFitX/releases
-
-</td>
-
-
-<img src="https://github.com/ohiocodehunter/pulsefitx/blob/main/src/assets/preview.png" width="100%"/>
-
-
-</td>
-</tr>
+  <tr>
+    <td width="52%" valign="top">
+      <h4>† OCH Abyss Studio — Portfolio</h4>
+      <p>Dark gothic minimalist developer portfolio built with <strong>TanStack Start</strong>, <strong>React</strong>, <strong>TypeScript</strong>, <strong>GSAP</strong>, and <strong>MongoDB Atlas</strong>. Includes optical hero distortion, bilingual <code>EN / 日本語</code> mode, a markdown Journal, and a custom Lofi Lounge player.</p>
+      <p>
+        <code>React</code> <code>TanStack Start</code> <code>TypeScript</code> <code>MongoDB</code> <code>GSAP</code>
+      </p>
+      <a href="https://ohiocodehunter.com">Live Site ↗</a> &nbsp;·&nbsp;
+      <a href="https://github.com/ohiocodehunter/ghothic-portfolio">Source ↗</a>
+    </td>
+    <td width="48%" valign="top">
+      <h4>PulseFitX — AI Fitness Platform</h4>
+      <p>Full-stack AI fitness and nutrition platform featuring AI meal planning, workout tracking, recovery scoring, multilingual <code>EN / JA</code> support, and an AI fitness coach.</p>
+      <p>
+        <code>React</code> <code>Vite</code> <code>Firebase</code> <code>Firestore</code> <code>Gemini AI</code>
+      </p>
+      <a href="https://pulsefitx.netlify.app">Live Demo ↗</a> &nbsp;·&nbsp;
+      <a href="https://github.com/ohiocodehunter/PulseFitX/releases">Android APK ↗</a>
+      <br /><br />
+      <img src="https://github.com/ohiocodehunter/pulsefitx/blob/main/src/assets/preview.png?raw=true" width="100%" alt="PulseFitX Preview" />
+    </td>
+  </tr>
 </table>
 
----
+#### `//` Selected Archive
 
-### 🌟 Featured Projects
-
-| Project                   | Description                    | Live Demo                       |
-| ------------------------- | ------------------------------ | ------------------------------- |
-| 🤖 GPT-3 React App        | AI powered chatbot interface   | https://och-gpt.netlify.app     |
-| 🛒 E-Commerce Platform    | Responsive shopping experience | https://och-cara.netlify.app    |
-| ₿ Blockchain Landing Page | Modern crypto landing page     | https://cryptobloom.netlify.app |
-| 🚌 Bus Booking App        | Online ticket booking system   | https://och-nextgen.netlify.app |
-| ✅ To-Do App               | Productivity task manager      | https://och-todo.netlify.app    |
-
-
----
-
-
-## 🚀 Tech Stack & Skills
-
-<p align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-</p>
+| Work | Summary | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Xora** | Modern SaaS landing experience with smooth scroll storytelling | `React` `Tailwind` `Motion` | [Repository ↗](https://github.com/ohiocodehunter/xora) |
+| **OCode** | Personal code playground & UI component lab | `TypeScript` `Vite` | [Repository ↗](https://github.com/ohiocodehunter/ocode) |
+| **JP Ohiocodehunter** | Bilingual web agency experience for the Japan market | `Web` `Bilingual EN/JA` | [Live ↗](https://jp-ohiocodehunter.b12sites.com/) |
+| **OCH GPT** | AI-powered conversational chatbot web interface | `React` `OpenAI` | [Live ↗](https://och-gpt.netlify.app) |
+| **Cara Commerce** | Responsive dark/modern storefront experience | `React` `CSS3` | [Live ↗](https://och-cara.netlify.app) |
+| **CryptoBloom** | Modern Web3 & blockchain landing page | `React` `Tailwind` | [Live ↗](https://cryptobloom.netlify.app) |
+| **NextGen Bus** | Online ticket booking web application | `JavaScript` `UI` | [Live ↗](https://och-nextgen.netlify.app) |
+| **OCH To-Do** | Clean productivity task manager | `React` `Local Storage` | [Live ↗](https://och-todo.netlify.app) |
 
 ---
 
-## 🌐 Connect with Me
+### `03 //` Technical Arsenal
 
-<p align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;">
-  <a href="https://github.com/ohiocodehunter" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/ohiocodehunter/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.youtube.com/@ohayouken" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://twitter.com/karandevloper" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"></a>
-  <a href="https://dev.to/ohiocodehunter" target="_blank"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"></a>
-</p>
+<div align="center">
 
----
+**Frontend & Motion**
 
-## 📊 GitHub Stats
+![React](https://img.shields.io/badge/React-050406?style=for-the-badge&logo=react&logoColor=dc143c)
+![TypeScript](https://img.shields.io/badge/TypeScript-050406?style=for-the-badge&logo=typescript&logoColor=dc143c)
+![TanStack](https://img.shields.io/badge/TanStack_Start-050406?style=for-the-badge&logo=reactquery&logoColor=dc143c)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-050406?style=for-the-badge&logo=tailwindcss&logoColor=dc143c)
+![GSAP](https://img.shields.io/badge/GSAP-050406?style=for-the-badge&logo=greensock&logoColor=dc143c)
+![Three.js](https://img.shields.io/badge/Three.js-050406?style=for-the-badge&logo=threedotjs&logoColor=dc143c)
+![Vite](https://img.shields.io/badge/Vite-050406?style=for-the-badge&logo=vite&logoColor=dc143c)
+![JavaScript](https://img.shields.io/badge/JavaScript-050406?style=for-the-badge&logo=javascript&logoColor=dc143c)
 
-<p align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ohiocodehunter&layout=compact&theme=radical" alt="Top Langs" style="max-width: 300px; height: 190px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=ohiocodehunter&show_icons=true&theme=radical" alt="GitHub Stats" style="max-width: 300px; height: 190px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ohiocodehunter&theme=radical" alt="Streak Stats" style="max-width: 300px; height: 190px;">
-</p>
+**Backend & Data**
 
----
+![Node.js](https://img.shields.io/badge/Node.js-050406?style=for-the-badge&logo=node.js&logoColor=dc143c)
+![Express](https://img.shields.io/badge/Express-050406?style=for-the-badge&logo=express&logoColor=dc143c)
+![MongoDB](https://img.shields.io/badge/MongoDB-050406?style=for-the-badge&logo=mongodb&logoColor=dc143c)
+![Firebase](https://img.shields.io/badge/Firebase-050406?style=for-the-badge&logo=firebase&logoColor=dc143c)
+![Linux](https://img.shields.io/badge/Linux-050406?style=for-the-badge&logo=linux&logoColor=dc143c)
+![Git](https://img.shields.io/badge/Git-050406?style=for-the-badge&logo=git&logoColor=dc143c)
 
-
-## 🌟 Fun Extras!
-
-### When I Debug  
-<p align="center">
-  <img src="https://media.giphy.com/media/l4FGI8GoTL7N4DsyI/giphy.gif" style="max-width: 100%; height: auto; max-height: 300px;" alt="Debugging GIF">
-</p>
-
-### During Deployment  
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" style="max-width: 100%; height: auto; max-height: 300px;" alt="Deployment GIF">
-</p>
-
-### My Reaction to “It Works on My Machine”  
-<p align="center">
-  <img src="https://media.giphy.com/media/26AHONQ79FdWZhAI0/giphy.gif" style="max-width: 100%; height: auto; max-height: 300px;" alt="Works on My Machine GIF">
-</p>
+</div>
 
 ---
 
-**💡 Let’s Collaborate**  
-Have an idea? Need a developer? Or just want to talk tech? I'm just a message away! 🚀
+### `04 //` Telemetry
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=ohiocodehunter&show_icons=true&bg_color=050406&title_color=dc143c&icon_color=dc143c&text_color=f4efe6&border_color=3a0d16&hide_border=false" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ohiocodehunter&layout=compact&bg_color=050406&title_color=dc143c&text_color=f4efe6&border_color=3a0d16&hide_border=false" alt="Top Languages" />
+
+<br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ohiocodehunter&background=050406&border=3a0d16&stroke=22090e&ring=dc143c&fire=dc143c&currStreakLabel=dc143c&sideNums=f4efe6&currStreakNum=f4efe6&dates=9ca3af&sideLabels=9ca3af" alt="GitHub Streak" />
+
+</div>
+
+---
+
+### `05 //` Transmissions
+
+<div align="center">
+
+<a href="https://ohiocodehunter.com"><img src="https://img.shields.io/badge/Website-ohiocodehunter.com-dc143c?style=for-the-badge&logo=safari&logoColor=ffffff" alt="Website" /></a>
+<a href="https://github.com/ohiocodehunter"><img src="https://img.shields.io/badge/GitHub-@ohiocodehunter-050406?style=for-the-badge&logo=github&logoColor=f4efe6" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/ohiocodehunter/"><img src="https://img.shields.io/badge/LinkedIn-Karan_OCH-050406?style=for-the-badge&logo=linkedin&logoColor=dc143c" alt="LinkedIn" /></a>
+<a href="https://twitter.com/karandevloper"><img src="https://img.shields.io/badge/X_/_Twitter-@karandevloper-050406?style=for-the-badge&logo=x&logoColor=f4efe6" alt="Twitter" /></a>
+<a href="https://www.youtube.com/@ohayouken"><img src="https://img.shields.io/badge/YouTube-@ohayouken-050406?style=for-the-badge&logo=youtube&logoColor=dc143c" alt="YouTube" /></a>
+<a href="https://dev.to/ohiocodehunter"><img src="https://img.shields.io/badge/Dev.to-@ohiocodehunter-050406?style=for-the-badge&logo=dev.to&logoColor=f4efe6" alt="Dev.to" /></a>
+<a href="https://codepen.io/ohiocodehunter"><img src="https://img.shields.io/badge/CodePen-@ohiocodehunter-050406?style=for-the-badge&logo=codepen&logoColor=dc143c" alt="CodePen" /></a>
+<a href="mailto:ohiocodehunter.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-050406?style=for-the-badge&logo=gmail&logoColor=dc143c" alt="Email" /></a>
+
+<br /><br />
+
+<sub><code>FORGED IN SHADOW // POLISHED BY CODE</code></sub><br />
+<sub>Available for select projects and remote full-stack work.</sub>
+
+</div>
